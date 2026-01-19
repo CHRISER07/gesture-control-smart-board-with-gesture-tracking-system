@@ -1,19 +1,60 @@
+# ============================================
+# Core Dependencies
+# ============================================
+
+# Computer Vision
 mediapipe==0.10.14
-
-protobuf==4.25.4
-
-tensorflow==2.17.0
-
-numpy==1.25.2
-
 opencv-python==4.8.0.76
-
-pyautogui==0.9.54
-
-streamlit==1.26.0
-
-Pillow==10.0.0
-
 cvzone==1.6.1
 
+# Deep Learning (MediaPipe backend)
+tensorflow==2.17.0
+protobuf==4.25.4
+
+# Numerical Computing
+numpy==1.25.2
+
+# Image Processing
+Pillow==10.0.0
+
+# Web Framework
+streamlit==1.26.0
+
+# Automation
+pyautogui==0.9.54
+
+# AI Integration
 google-generativeai==0.1.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# ============================================
+# Hand Tracking System Dependencies
+# ============================================
+
+# Serial Communication (for Arduino)
+pyserial==3.5
+
+# Data Analysis and Visualization
+pandas==2.0.3
+matplotlib==3.7.2
+
+# ============================================
+# Development Dependencies (Optional)
+# ============================================
+
+# Testing
+# pytest==7.4.0
+# pytest-cov==4.1.0
+
+# Code Quality
+# black==23.7.0
+# flake8==6.1.0
+# mypy==1.5.0
+
+# ============================================
+# Notes
+# ============================================
+# Install with: pip install -r requirements.txt
+# For development: pip install -r requirements.txt pytest black flake8
